@@ -3,7 +3,7 @@
 </h2>
 
 <div align="center" href="https://github.com/ghostty-org">
-  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/02868803-0278-4c8e-b66a-70d9d1768ec6" />
+  <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/0e7577ae-def2-40be-8535-036bf618cecf" />
 </div>
 
 <h2 align="center">Realização</h2>
